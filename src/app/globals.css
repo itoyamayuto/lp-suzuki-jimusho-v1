@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* SUZUKI事務所カラースキーム */
+  --color-main-blue: #6eb0de;
+  --color-main-blue-light: #f2f7f9;
+  --color-blue-sub: #2a6bbb;
+  --color-blue-light: #a3d2e8;
+  --color-blue-lighter: #f3f6f7;
+  --color-blue-dark: #1a5681;
+  --color-blue-darker: #175199;
+  --color-bg: #fffffd;
+  --color-text: #333333;
+  --color-text-light: #666666;
+  --color-footer-bg: #8d8d8d;
+  --color-border: #e0e0e0;
+  --color-white: #ffffff;
+  --color-cta-phone: #1a5681;
+  --color-cta-web: #2a6bbb;
+
+  /* フォント */
+  --font-sans: "Noto Sans JP", "Zen Kaku Gothic New", sans-serif;
+  --font-heading: "Montserrat", "Noto Sans JP", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-text);
+  background: var(--color-bg);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  padding-bottom: 50px;
+}
+
+@media (min-width: 768px) {
+  body {
+    padding-bottom: 0;
+  }
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
